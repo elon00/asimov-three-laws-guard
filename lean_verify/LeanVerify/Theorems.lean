@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms asimov_three_laws_guard_reentrancy_blocked
+#print axioms asimov_three_laws_guard_underpaid_rejected
+#print axioms asimov_three_laws_guard_zero_owner_rejected
+#print axioms asimov_three_laws_guard_mint_preserves_cap
+#print axioms asimov_three_laws_guard_mint_conserves_supply_diff
+end LeanVerify
